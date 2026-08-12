@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Character Prompt Generator</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-slate-100">
+
+<div class="max-w-7xl mx-auto p-6">
+
+    <div class="bg-white rounded-2xl shadow-lg p-6">
+
+        <h1 class="text-3xl font-bold mb-2">
+            AI Character Prompt Generator
+        </h1>
+
+        <p class="text-gray-500 mb-8">
+            Upload image → Analyze Character → Generate Prompt
+        </p>
+
+        <div class="grid md:grid-cols-2 gap-8">
+
+            <!-- LEFT PANEL -->
+
+            <div>
+
+                <h2 class="text-xl font-semibold mb-4">
+                    Image Upload
+                </h2>
+
+                <div class="space-y-4">
+
+                    <div>
+                        <label class="font-medium">
+                            Main Character Image
+                        </label>
+
+                        <input
+                            type="file"
+                            class="w-full border rounded-lg p-3 mt-2">
+                    </div>
+
+                    <div>
+                        <label class="font-medium">
+                            Face Reference (Optional)
+                        </label>
+
+                        <input
+                            type="file"
+                            class="w-full border rounded-lg p-3 mt-2">
+                    </div>
+
+                    <div>
+                        <label class="font-medium">
+                            Pose Reference (Optional)
+                        </label>
+
+                        <input
+                            type="file"
+                            class="w-full border rounded-lg p-3 mt-2">
+                    </div>
+
+                    <div>
+                        <label class="font-medium">
+                            Outfit Reference (Optional)
+                        </label>
+
+                        <input
+                            type="file"
+                            class="w-full border rounded-lg p-3 mt-2">
+                    </div>
+
+                    <div>
+                        <label class="font-medium">
+                            Background Reference (Optional)
+                        </label>
+
+                        <input
+                            type="file"
+                            class="w-full border rounded-lg p-3 mt-2">
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT PANEL -->
+
+            <div>
+
+                <h2 class="text-xl font-semibold mb-4">
+                    Character Controls
+                </h2>
+
+                <div class="grid grid-cols-2 gap-4">
+
+                    <select class="border p-3 rounded-lg">
+                        <option>Gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Androgynous</option>
+                    </select>
+
+                    <select class="border p-3 rounded-lg">
+                        <option>Age</option>
+                        <option>Teen</option>
+                        <option>Young Adult</option>
+                        <option>Adult</option>
+                    </select>
+
+                    <select class="border p-3 rounded-lg">
+                        <option>Expression</option>
+                        <option>Neutral</option>
+                        <option>Smile</option>
+                        <option>Luxury</option>
+                        <option>Editorial</option>
+                        <option>Confident</option>
+                    </select>
+
+                    <select class="border p-3 rounded-lg">
+                        <option>Hair Style</option>
+                        <option>Long Hair</option>
+                        <option>Short Hair</option>
+                        <option>Wavy Hair</option>
+                        <option>Bun Hair</option>
+                    </select>
+
+                    <select class="border p-3 rounded-lg">
+                        <option>Pose</option>
+                        <option>Standing</option>
+                        <option>Walking</option>
+                        <option>Runway Pose</option>
+                        <option>Vogue Pose</option>
+                        <option>Mirror Selfie</option>
+                        <option>Luxury Pose</option>
+                    </select>
+
+                    <select class="border p-3 rounded-lg">
+                        <option>Shot Type</option>
+                        <option>Close Up</option>
+                        <option>Half Body</option>
+                        <option>Three Quarter</option>
+                        <option>Full Body</option>
+                    </select>
+
+                    <select class="border p-3 rounded-lg">
+                        <option>Camera Angle</option>
+                        <option>Eye Level</option>
+                        <option>Low Angle</option>
+                        <option>High Angle</option>
+                        <option>Bird Eye View</option>
+                    </select>
+
+                    <select class="border p-3 rounded-lg">
+                        <option>Background</option>
+                        <option>Studio</option>
+                        <option>Tokyo Street</option>
+                        <option>Luxury Hotel</option>
+                        <option>Beach</option>
+                    </select>
+
+                    <select class="border p-3 rounded-lg">
+                        <option>Art Style</option>
+                        <option>Photorealistic</option>
+                        <option>Hyperrealistic</option>
+                        <option>Anime</option>
+                        <option>Vogue Editorial</option>
+                    </select>
+
+                    <select class="border p-3 rounded-lg">
+                        <option>Lighting</option>
+                        <option>Softbox</option>
+                        <option>Golden Hour</option>
+                        <option>Rembrandt</option>
+                        <option>Moody</option>
+                    </select>
+
+                    <select class="border p-3 rounded-lg">
+                        <option>Color Tone</option>
+                        <option>Warm Soft</option>
+                        <option>Golden</option>
+                        <option>Cool Blue</option>
+                        <option>Winter Tone</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ADVANCED CONTROLS -->
+
+        <div class="mt-10">
+
+            <h2 class="text-xl font-semibold mb-4">
+                Advanced Controls
+            </h2>
+
+            <div class="grid md:grid-cols-3 gap-6">
+
+                <div>
+                    <label>Character Consistency</label>
+
+                    <input
+                        type="range"
+                        min="0"
+                        max="100"
+                        value="90"
+                        class="w-full">
+                </div>
+
+                <div>
+                    <label>Face Similarity</label>
+
+                    <input
+                        type="range"
+                        min="0"
+                        max="100"
+                        value="95"
+                        class="w-full">
+                </div>
+
+                <div>
+                    <label>Style Strength</label>
+
+                    <input
+                        type="range"
+                        min="0"
+                        max="100"
+                        value="80"
+                        class="w-full">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- BUTTON -->
+
+        <div class="mt-8">
+
+            <button
+                class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-xl">
+                Generate Prompt
+            </button>
+
+        </div>
+
+        <!-- OUTPUT -->
+
+        <div class="mt-10">
+
+            <h2 class="text-xl font-semibold mb-4">
+                Generated Prompt
+            </h2>
+
+            <textarea
+                rows="12"
+                class="w-full border rounded-xl p-4"
+                placeholder="Generated prompt will appear here..."></textarea>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
